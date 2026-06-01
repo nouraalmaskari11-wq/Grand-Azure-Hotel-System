@@ -1,0 +1,15 @@
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\bin\Debug\net8.0\GrandAzureHotelSystem.exe
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\bin\Debug\net8.0\GrandAzureHotelSystem.deps.json
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\bin\Debug\net8.0\GrandAzureHotelSystem.runtimeconfig.json
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\bin\Debug\net8.0\GrandAzureHotelSystem.dll
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\bin\Debug\net8.0\GrandAzureHotelSystem.pdb
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\obj\Debug\net8.0\GrandAzureHotelSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\obj\Debug\net8.0\GrandAzureHotelSystem.AssemblyInfoInputs.cache
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\obj\Debug\net8.0\GrandAzureHotelSystem.AssemblyInfo.cs
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\obj\Debug\net8.0\GrandAzureHotelSystem.csproj.CoreCompileInputs.cache
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\obj\Debug\net8.0\GrandAzureHotelSystem.sourcelink.json
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\obj\Debug\net8.0\GrandAzureHotelSystem.dll
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\obj\Debug\net8.0\refint\GrandAzureHotelSystem.dll
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\obj\Debug\net8.0\GrandAzureHotelSystem.pdb
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\obj\Debug\net8.0\GrandAzureHotelSystem.genruntimeconfig.cache
+C:\Users\noor1\OneDrive\Desktop\Solutions\GrandAzureHotelSystem\GrandAzureHotelSystem\obj\Debug\net8.0\ref\GrandAzureHotelSystem.dll
